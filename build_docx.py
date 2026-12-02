@@ -123,10 +123,9 @@ run(p, "MOHAMAD KHAIRUL HAIQAL BIN MOHAMAD RAZALI", size=18, bold=True)
 p = para(before=1.5)
 run(p, "Software Engineer Intern — Selangor, Malaysia", size=10, bold=True)
 p = para(before=1.5)
-run(p, "[Phone number — to add]", size=9, italic=True, color=PH)
-run(p, " | khairulhaiqal39@gmail.com | Selangor, Malaysia", size=9)
+run(p, "+60 18-206 7512 | khairulhaiqal39@gmail.com | Selangor, Malaysia", size=9)
 p = para()
-run(p, "portfolio-beta-rust-30.vercel.app | github.com/redberrysss", size=9)
+run(p, "khairul-haiqal.vercel.app | github.com/redberrysss", size=9)
 
 # ---------------- summary ----------------
 heading("Professional Summary")
@@ -139,15 +138,13 @@ run(p, "Information Technology (Honours) student at Universiti Malaysia Kelantan
 
 # ---------------- education ----------------
 heading("Education")
-row("Bachelor of Information Technology with Honours", "Oct 2023 – Present", before=2.5)
+row("Bachelor of Information Technology with Honours", "Oct 2023 – Nov 2027 (expected)", before=2.5)
 line("Faculty of Data Science & Computing, Universiti Malaysia Kelantan (UMK)")
 p = para(before=0.5)
-run(p, "CGPA: 3.61  ·  Expected graduation: ")
-run(p, "[month and year — to add]", italic=True, color=PH)
+run(p, "CGPA: 3.61")
 p = para(before=0.5)
-run(p, "Relevant coursework: ")
-run(p, "[add 3–4 course names, e.g. software engineering, database systems, data structures & algorithms]",
-    italic=True, color=PH)
+run(p, "Relevant coursework: Application Development, Computer Evolution, Natural Language Processing, "
+       "Machine Learning")
 
 # ---------------- skills ----------------
 heading("Technical Skills")
@@ -182,27 +179,26 @@ bullet("Visualised metrics with Recharts and stored live operational data in Fir
        "built with Vite.")
 
 row("Rompin Explorer — Full-Stack Mobile Application", "Flutter, Firebase", before=6)
-line("In progress", italic=True)
-bullet("Developing a full-stack mobile application for Rompin Explorer using Flutter for the client and Firebase "
-       "for backend services. Scope and features are still being finalised.")
+line("github.com/redberrysss/Rompin-Trail-Buddy-")
+bullet("Built a full-stack mobile application for Rompin Explorer with a Flutter client and Firebase backend, "
+       "plus the companion web experience at rompin-web.vercel.app.")
 
 # ---------------- work experience ----------------
 heading("Work Experience")
-row("Food Delivery ", "[employer, city, dates — to add]", ph_left="[job title to confirm]", before=2.5)
-bullet("", ph_text="[Add 2–3 responsibilities: typical deliveries per shift, route planning, order accuracy, "
-                   "customer handling]")
-row("Warehouse ", "[employer, city, dates — to add]", ph_left="[job title to confirm]", before=5)
-bullet("", ph_text="[Add 2–3 responsibilities: picking and packing, inventory handling, safety procedures, "
-                   "team coordination]")
+row("Operations Team — AGTRAN Car Rental, KLIA", "Jun 2022 – Present", before=2.5)
+bullet("Worked across five roles in the operations team — operations supervisor, booking officer, vehicle "
+       "handover, inspection and maintenance, and vehicle returns and customer service.")
+bullet("As Operations Supervisor, coordinated daily work, staff schedules and vehicle availability for the "
+       "operation.")
+bullet("Managed customer enquiries, reservations, payments and rental records; inspected vehicles for "
+       "cleanliness, fuel and condition, and arranged servicing or repairs.")
+bullet("Handled vehicle returns, recorded damage and additional charges, and helped resolve customer complaints.")
 
 # ---------------- additional ----------------
 heading("Additional Information")
 p = para(before=2)
 run(p, "Languages: ", bold=True)
 run(p, "Malay (native), English (fluent)")
-p = para(before=1.4)
-run(p, "Certifications & activities: ", bold=True)
-run(p, "[add only if verifiable — omit this line if none]", italic=True, color=PH)
 
 out = "/Users/kerol/Project/resume-2026/Khairul-Haiqal-Resume.docx"
 doc.save(out)
