@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Khairul Haiqal — Resume</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #1d2733; font-size: 8.75pt; line-height: 1.37;
+  }
+  .page { width: 210mm; min-height: 297mm; display: flex; background: #fff; }
+
+  /* ---------- sidebar ---------- */
+  .sidebar {
+    width: 64mm; flex: 0 0 64mm; background: #12294b; color: #dbe4f0;
+    padding: 12mm 7mm 9mm 7mm; display: flex; flex-direction: column;
+  }
+  .photo {
+    width: 33mm; height: 40mm; object-fit: cover; object-position: 50% 20%;
+    display: block; margin: 0 auto 8mm; border-radius: 1.2mm;
+    border: 1.6pt solid rgba(255,255,255,.22);
+  }
+  .side-h {
+    font-size: 8.1pt; letter-spacing: .85pt; text-transform: uppercase;
+    color: #ffffff; font-weight: 700; margin: 0 0 2mm;
+    padding-bottom: 1.2mm; border-bottom: .6pt solid rgba(255,255,255,.28);
+  }
+  .side-block { margin-bottom: 6.2mm; }
+  .contact { font-size: 8pt; line-height: 1.5; color: #c3cfe0; }
+  .contact div { margin-bottom: .9mm; }
+  .contact .k { color: #6f93c7; font-size: 6.9pt; letter-spacing: .35pt;
+    text-transform: uppercase; display: block; margin-bottom: .2mm; }
+  .contact a { color: #dbe4f0; text-decoration: none; }
+
+  .skill-group { margin-bottom: 2.9mm; }
+  .skill-group .label {
+    font-size: 7.2pt; letter-spacing: .45pt; text-transform: uppercase;
+    color: #7fa4d6; font-weight: 700; margin-bottom: .7mm;
+  }
+  .skill-group .items { font-size: 7.9pt; line-height: 1.45; color: #cfd9e6; }
+  .lang-row { font-size: 7.9pt; color: #cfd9e6; display: flex;
+    justify-content: space-between; margin-bottom: 1.1mm; }
+  .lang-row span:last-child { color: #8fa9c9; font-size: 7.4pt; }
+  .sidebar .foot { margin-top: auto; font-size: 6.7pt; color: #56729c;
+    letter-spacing: .6pt; text-transform: uppercase; }
+
+  /* ---------- main ---------- */
+  .main { flex: 1; padding: 11mm 10mm 8mm 9mm; }
+  .name { font-size: 18.5pt; line-height: 1.12; font-weight: 700;
+    color: #12294b; letter-spacing: -.2pt; }
+  .role { font-size: 8.4pt; color: #2f6fb3; font-weight: 700;
+    letter-spacing: .6pt; text-transform: uppercase; margin-top: 2.2mm; }
+  .head-rule { height: 1.8pt; background: #12294b; margin: 3.2mm 0 3.8mm; width: 100%; }
+
+  .sec { margin-bottom: 3.5mm; }
+  .sec-h {
+    font-size: 8.4pt; letter-spacing: .8pt; text-transform: uppercase;
+    font-weight: 700; color: #12294b; margin-bottom: 2.1mm;
+    display: flex; align-items: center; gap: 2.4mm;
+  }
+  .sec-h:after { content: ""; flex: 1; height: .7pt; background: #ccd6e2; }
+
+  .summary { font-size: 8.8pt; color: #2b3745; text-align: justify; }
+
+  .entry { margin-bottom: 2.3mm; }
+  .entry:last-child { margin-bottom: 0; }
+  .entry-top { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .entry-title { font-size: 9.7pt; font-weight: 700; color: #16233a; }
+  .entry-meta { font-size: 7.5pt; color: #6b7b8f; white-space: nowrap; letter-spacing: .2pt; }
+  .stack { font-size: 7.4pt; color: #2f6fb3; letter-spacing: .25pt; margin-top: .3mm; font-weight: 600; }
+  .entry-sub { font-size: 8.1pt; color: #5a6b80; margin-top: .2mm; font-style: italic; }
+
+  ul { list-style: none; margin-top: 1.1mm; }
+  li { position: relative; padding-left: 3.1mm; margin-bottom: .55mm; color: #2b3745; }
+  li:before { content: ""; position: absolute; left: .4mm; top: 1.35mm;
+    width: 1.1mm; height: 1.1mm; background: #2f6fb3; border-radius: 50%; }
+  li b { color: #16233a; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <aside class="sidebar">
+    <img class="photo" src="photo.jpg" alt="Portrait">
+
+    <div class="side-block">
+      <div class="side-h">Contact</div>
+      <div class="contact">
+        <div><span class="k">Phone</span>+60 18-260 7512</div>
+        <div><span class="k">Email</span>khairulhaiqal39@address.com</div>
+        <div><span class="k">GitHub</span>github.com/redberrysss</div>
+        <div><span class="k">Location</span>Selangor, Malaysia</div>
+      </div>
+    </div>
+
+    <div class="side-block">
+      <div class="side-h">Technical Skills</div>
+      <div class="skill-group">
+        <div class="label">Languages</div>
+        <div class="items">JavaScript, TypeScript, Dart, Python, PHP, Java, C++</div>
+      </div>
+      <div class="skill-group">
+        <div class="label">Frontend</div>
+        <div class="items">React, Next.js, Flutter, Tailwind CSS, HTML/CSS</div>
+      </div>
+      <div class="skill-group">
+        <div class="label">Backend &amp; Data</div>
+        <div class="items">Node.js, Express, REST APIs, Firebase (Firestore, Auth), n8n, SQL</div>
+      </div>
+      <div class="skill-group">
+        <div class="label">Tools</div>
+        <div class="items">Git &amp; GitHub, Android Studio, Xcode, Figma, Vite</div>
+      </div>
+    </div>
+
+    <div class="side-block">
+      <div class="side-h">Coursework</div>
+      <div class="items" style="font-size:7.9pt;line-height:1.45;">Software Development &middot; Database Systems &middot; Networking &middot; System Analysis</div>
+    </div>
+
+    <div class="side-block">
+      <div class="side-h">Languages</div>
+      <div class="lang-row"><span>Malay</span><span>Native</span></div>
+      <div class="lang-row"><span>English</span><span>Fluent</span></div>
+      <div class="lang-row"><span>Mandarin</span><span>Basic</span></div>
+    </div>
+
+    <div class="foot">Curriculum Vitae</div>
+  </aside>
+
+  <main class="main">
+    <div class="name">Mohamad Khairul Haiqal<br>Bin Mohamad Razali</div>
+    <div class="role">Information Technology Student &middot; Full-Stack Developer</div>
+    <div class="head-rule"></div>
+
+    <section class="sec">
+      <div class="sec-h">Profile</div>
+      <p class="summary">Information Technology student at Universiti Malaysia Kelantan (CGPA 3.77) who builds and ships complete products — web, mobile and real-time. Four self-directed projects cover an AI-assisted order system, a Flutter donation app on Firebase, a server-authoritative multiplayer game and a data dashboard. Comfortable owning a feature from schema through UI; looking for a software engineering internship where that range is useful.</p>
+    </section>
+
+    <section class="sec">
+      <div class="sec-h">Projects</div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">UniOrder AI &mdash; Order Management for Student Sellers</div>
+          <div class="entry-meta">Next.js &middot; n8n</div>
+        </div>
+        <div class="stack">Next.js 16 App Router &middot; TypeScript &middot; Tailwind CSS &middot; n8n</div>
+        <ul>
+          <li>Built a Malay-language web app for student food sellers who take cake and kuih orders through WhatsApp groups: pasted messages are parsed by an AI workflow into structured line items, then reviewed and confirmed before saving.</li>
+          <li>Wrote server-side API routes with HMAC-SHA256 signed HttpOnly session cookies, keeping the webhook URL and API key off the client.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">KongsiRezeki Mobile &mdash; Community Donation App</div>
+          <div class="entry-meta">Flutter &middot; Firebase</div>
+        </div>
+        <div class="stack">Flutter (Material 3) &middot; Dart &middot; Firebase Auth &middot; Firestore</div>
+        <ul>
+          <li>Ported an existing donation and volunteering web platform to a Flutter app shipping on Android, iOS, macOS and web from one codebase, preserving the Firestore schema and Malay role names so both clients share one live backend.</li>
+          <li>Tested flows against the Firebase emulator suite with seeded data, so feature work ran without touching production records.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Neon Rift &mdash; Real-Time Multiplayer Arcade</div>
+          <div class="entry-meta">Node.js &middot; Three.js</div>
+        </div>
+        <div class="stack">Express 5 &middot; WebSocket (ws) &middot; Three.js &middot; QR pairing</div>
+        <ul>
+          <li>Built a local multiplayer game where 2–4 phones become controllers for a shared screen after joining via a QR code on the same Wi-Fi.</li>
+          <li>Kept the server authoritative — movement, pickups, cooldowns, scoring and the match clock all run server-side while phones only send input.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Autism Progress Dashboard</div>
+          <div class="entry-meta">React &middot; Firebase</div>
+        </div>
+        <div class="stack">React 19 &middot; Vite &middot; React Router &middot; Recharts &middot; Leaflet</div>
+        <ul>
+          <li>Developed a role-separated dashboard — public overview plus parent login — with child profiles, progress monitoring and generated reports.</li>
+          <li>Visualised developmental progress with Recharts and mapped geolocated records on a Leaflet map, backed by Firebase authentication and live data.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-h">Leadership &amp; Activities</div>
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Technical Exco &mdash; Selangor Student Association</div>
+          <div class="entry-meta">Oct 2025 – Jun 2026</div>
+        </div>
+        <ul>
+          <li>Ran technical setup for club programmes and events — multimedia, sound and system operations — coordinating with committee teams to keep events on schedule.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Vice President &mdash; SST Club</div>
+          <div class="entry-meta">Oct 2025 – Jun 2026</div>
+        </div>
+        <ul>
+          <li>Led club activities and student programmes, and coordinated technical workshops and collaborative sessions for members.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-h">Education</div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Bachelor of Information Technology</div>
+          <div class="entry-meta">Oct 2023 – Present</div>
+        </div>
+        <div class="entry-sub">Universiti Malaysia Kelantan &middot; CGPA 3.77</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Matriculation Programme (Physical Science)</div>
+          <div class="entry-meta">Jul 2021 – Jul 2023</div>
+        </div>
+        <div class="entry-sub">Kolej Matrikulasi Melaka &middot; CGPA 3.57</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Sijil Pelajaran Malaysia (SPM)</div>
+          <div class="entry-meta">2019 – 2022</div>
+        </div>
+        <div class="entry-sub">Sekolah Menengah Kebangsaan Seksyen 19, Selangor</div>
+      </div>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>
