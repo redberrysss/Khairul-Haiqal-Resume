@@ -8,19 +8,20 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body { font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.45; color: #000; }
-  .page { width: 210mm; min-height: 297mm; padding: 18mm 20mm 18mm 20mm; }
+  .page { width: 210mm; min-height: 297mm; padding: 16mm 20mm 12mm 20mm; }
 
   .name { font-size: 15pt; font-weight: 700; letter-spacing: .1pt; }
   .contact { font-size: 9.6pt; margin-top: 1.2mm; line-height: 1.5; }
   .contact a { color: #000; text-decoration: none; }
   .rule { border-top: .75pt solid #000; margin: 4.5mm 0 5mm; }
 
-  p { margin-bottom: 3.2mm; text-align: justify; }
-  .block { margin-bottom: 4.5mm; line-height: 1.45; }
+  p { margin-bottom: 2.7mm; text-align: justify; }
+  .block { margin-bottom: 4mm; line-height: 1.4; }
   .date { margin-bottom: 4.5mm; }
   .subject { font-weight: 700; margin-bottom: 3.2mm; }
-  .sign { margin-top: 5.5mm; }
-  .sign .nm { font-weight: 700; margin-top: 9mm; }
+  .sign { margin-top: 3mm; }
+  .sign .sig { height: 24mm; display: block; margin: 0 0 1mm; }
+  .sign .nm { font-weight: 700; margin-top: 1mm; }
   .ph { border: .5pt dashed #999; padding: 0 .6mm; font-style: italic; }
 </style>
 </head>
@@ -58,6 +59,7 @@
 
   <div class="sign">
     Sincerely,
+    <img src="signature.png" alt="Signature" class="sig">
     <div class="nm">MOHAMAD KHAIRUL HAIQAL BIN MOHAMAD RAZALI</div>
     Bachelor of Information Technology with Honours<br>
     Universiti Malaysia Kelantan
